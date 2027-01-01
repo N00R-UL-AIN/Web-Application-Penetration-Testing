@@ -87,3 +87,11 @@ No confirmed vulnerability is established by this traffic capture alone.
 - No active exploitation was performed.
 - Sensitive authentication information has been excluded from this report.
 - Further testing is required to establish security findings.
+
+## 9. Evidence Screenshots
+
+### Login Request
+![Login Request](screenshots/login-request.png)
+
+### Login Response
+![Login Response](screenshots/login-response.png)
