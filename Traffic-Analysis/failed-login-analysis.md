@@ -65,3 +65,11 @@ However, additional testing is necessary to assess rate limiting, brute-force pr
 - Only one unsuccessful login response was examined.
 - No automated password guessing or brute-force testing was performed.
 - No confirmed authentication vulnerability was established.
+
+## 8. Evidence Screenshots
+
+### Failed Login Request
+![Failed Login Request](screenshots/failed-login-request.png)
+
+### Failed Login Response
+![Failed Login Response](screenshots/failed-login-response.png)
