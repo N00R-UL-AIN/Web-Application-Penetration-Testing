@@ -75,12 +75,12 @@ The wildcard CORS header is an observation requiring further contextual assessme
 
 ### 8.1 Burp Suite HTTP History
 
-![HTTP History](screenshots/http-history.png)
+![HTTP History](screenshots/HTTP-History.png)
 
 ### 8.2 Homepage HTTP Request
 
-![Homepage Request](screenshots/homepage-request.png)
+![Homepage Request](screenshots/Homepage-Request.png)
 
 ### 8.3 Homepage HTTP Response
 
-![Homepage Response](screenshots/homepage-response.png)
+![Homepage Response](screenshots/Homepage-Response.png)
