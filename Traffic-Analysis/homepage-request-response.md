@@ -70,3 +70,17 @@ The wildcard CORS header is an observation requiring further contextual assessme
 - Only the captured homepage request and response were examined.
 - No active exploitation or modification of HTTP requests was performed during this analysis.
 - Further testing is required before identifying confirmed vulnerabilities.
+
+## 8. Evidence Screenshots
+
+### 8.1 Burp Suite HTTP History
+
+![HTTP History](screenshots/http-history.png)
+
+### 8.2 Homepage HTTP Request
+
+![Homepage Request](screenshots/homepage-request.png)
+
+### 8.3 Homepage HTTP Response
+
+![Homepage Response](screenshots/homepage-response.png)
