@@ -56,3 +56,7 @@ This observation does not establish that rate limiting is absent. Further contro
 - Only the supplied response was analysed in this assessment.
 - No automated brute-force testing was conducted.
 - The assessment does not establish the presence or absence of server-side rate-limiting controls.
+
+## 8. Evidence Screenshot
+
+![Rate Limiting Response](screenshots/rate-limit-response.png)
